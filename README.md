@@ -14,16 +14,16 @@ Features so far:
 
 
 Technologies used:
--Python
--Scapy
--npcap
--ARP
--Ethernet Networking
+- Python
+- Scapy
+- npcap
+- ARP
+- Ethernet Networking
 
 Requirements:
-Python 3 
-Scapy
-Npcap (Only for windows!)
+- Python 3 
+- Scapy
+- Npcap (Only for windows!)
 
 
 Development cycle:
