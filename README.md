@@ -1,6 +1,8 @@
 DISCOTIME V1 - LAN DISCOVERY TOOL
 Written by Nullpin/Oskar
 
+
+RUN THROUGH TERMINAL!
 Welcome to Discotime, this is a network discovery tool that scans your local network. It is built through Python and the Scapy library. It uses ARP requests and records any ipv4 and mac addresses into a local .txt file.
 
 This project was created as a means to deepen my understanding in practical networking outside of cisco packet tracer and also develop my Python skills and finally packet analysis.
